@@ -54,11 +54,15 @@ def exception_filter_hook(event, hint):
 try:
     import sentry_sdk
     from sentry_sdk.integrations.django import DjangoIntegration
+    from sentry_sdk.integrations.celery import CeleryIntegration
 
     sentry_sdk.init(
         dsn="{{SENTRY_DSN}}",
         integrations=[
             DjangoIntegration(),
+            CeleryIntegration(
+                monitor_beat_tasks=True
+            ),
         ],
         before_send=exception_filter_hook,
         send_default_pii=True,
