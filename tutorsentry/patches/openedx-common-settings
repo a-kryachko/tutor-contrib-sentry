@@ -57,6 +57,7 @@ try:
 
     sentry_sdk.init(
         dsn="{{SENTRY_DSN}}",
+        environment="{{SENTRY_ENVIRONMENT}}",
         integrations=[
             DjangoIntegration(),
         ],
