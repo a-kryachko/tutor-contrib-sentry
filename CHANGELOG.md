@@ -1,5 +1,46 @@
 # CHANGELOG
 
+<!--
+All enhancements and changes will be documented in this file.  It adheres to
+the structure of http://keepachangelog.com/ ,
+
+This project adheres to Semantic Versioning (http://semver.org/).
+-->
+
+## Unreleased
+
+See the fragment files in the [changelog.d/ directory](./changelog.d).
+
+<!-- scriv-insert-here -->
+
+<a id='changelog-22.0.0'></a>
+## 22.0.0 — 2026-06-26
+
+### Added
+
+- Support for the Verawood release.
+
+<a id='changelog-21.0.0'></a>
+## 21.0.0 — 2026-01-28
+
+### Added
+
+- Add support for the Ulmo release.
+
+### Changed
+
+- Bump the sentry-sdk version to 2.46.0
+
+<a id='changelog-20.0.0'></a>
+## v20.0.0 (2025-07-02)
+
+### Added
+
+- Support for the Teak release.
+
+### Changed
+
+- Update the sentry-sdk version to 2.29.1
 
 ## v19.0.0 (2024-12-18)
 
